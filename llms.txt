@@ -10,7 +10,7 @@ Datos clave:
 - Herramientas: Meta Business Suite, Instagram, Shopify, Microsoft Dynamics 365, SPSS, R Studio, Microsoft 365, Figma, Canva y Miro.
 - Contacto: carlosubu@gmail.com · +34 640 61 29 04 · https://www.linkedin.com/in/carlos-osuna-274a30227/
 
-Los casos de marcas reales son trabajos académicos del Máster en Marketing Digital de ESIC; no son trabajos oficiales para esas marcas.
+Los casos de marcas reales son trabajos académicos del Máster en Marketing Digital de ESIC (el de Embou es su Trabajo Fin de Máster); no son trabajos oficiales para esas marcas.
 
 ## Portfolio
 
@@ -19,6 +19,7 @@ Los casos de marcas reales son trabajos académicos del Máster en Marketing Dig
 
 ## Casos
 
+- [Embou: retener y convertir (Trabajo Fin de Máster)](https://cosuna-22.github.io/carlos-portfolio/embou.html): plan de marketing digital 2027–2029 para Embou, operadora aragonesa del grupo MasOrange, en el mercado residencial; ocho tácticas de retención y conversión con 150.000 € en 2027 y simuladores interactivos. Carlos hizo el análisis externo, la segmentación y el posicionamiento, y las tácticas T1.3 (segunda residencia por WhatsApp) y T3.2 (configurador con precio final). Los datos internos de la empresa aparecen tapados. ([English](https://cosuna-22.github.io/carlos-portfolio/en/embou.html))
 - [FOREO: estrategia SEO y SEM 2026](https://cosuna-22.github.io/carlos-portfolio/foreo.html): estrategia de 550.000 € para la máscara LED FAQ Swiss 202 en España; ROAS SEM de 5,44x en el escenario base. ([English](https://cosuna-22.github.io/carlos-portfolio/en/foreo.html))
 - [PlayStation: plan de medios de Spider-Man 2](https://cosuna-22.github.io/carlos-portfolio/playstation.html): plan de medios de lanzamiento, 70 % digital; Carlos se encargó del bloque de Display y RTB. ([English](https://cosuna-22.github.io/carlos-portfolio/en/playstation.html))
 - [KFC: todos los caminos llevan a casa](https://cosuna-22.github.io/carlos-portfolio/kfc.html): plan omnicanal de delivery de 4 M€ para llevar pedidos de los agregadores al canal propio; Carlos desarrolló el ecommerce en Shopify (Eduardo Drop). ([English](https://cosuna-22.github.io/carlos-portfolio/en/kfc.html))
